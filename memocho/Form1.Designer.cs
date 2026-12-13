@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             memoContent = new LineNumberTextBox();
             lineNumberPanel = new Panel();
             menuStrip1 = new MenuStrip();
@@ -50,6 +51,8 @@
             fontDialog1 = new FontDialog();
             colorDialog1 = new ColorDialog();
             redoButton = new Button();
+            toolTip1 = new ToolTip(components);
+            toolTip2 = new ToolTip(components);
             menuStrip1.SuspendLayout();
             statusStrip1.SuspendLayout();
             SuspendLayout();
@@ -95,33 +98,33 @@
             // 開くToolStripMenuItem
             // 
             開くToolStripMenuItem.Name = "開くToolStripMenuItem";
-            開くToolStripMenuItem.Size = new Size(161, 22);
+            開くToolStripMenuItem.Size = new Size(180, 22);
             開くToolStripMenuItem.Text = "開く";
             開くToolStripMenuItem.Click += 開くToolStripMenuItem_Click;
             // 
             // 上書き保存ToolStripMenuItem
             // 
             上書き保存ToolStripMenuItem.Name = "上書き保存ToolStripMenuItem";
-            上書き保存ToolStripMenuItem.Size = new Size(161, 22);
+            上書き保存ToolStripMenuItem.Size = new Size(180, 22);
             上書き保存ToolStripMenuItem.Text = "上書き保存";
             上書き保存ToolStripMenuItem.Click += 上書き保存ToolStripMenuItem_Click;
             // 
             // 名前を付けて保存ToolStripMenuItem
             // 
             名前を付けて保存ToolStripMenuItem.Name = "名前を付けて保存ToolStripMenuItem";
-            名前を付けて保存ToolStripMenuItem.Size = new Size(161, 22);
+            名前を付けて保存ToolStripMenuItem.Size = new Size(180, 22);
             名前を付けて保存ToolStripMenuItem.Text = "名前を付けて保存";
             名前を付けて保存ToolStripMenuItem.Click += 名前を付けて保存ToolStripMenuItem_Click;
             // 
             // toolStripMenuItem2
             // 
             toolStripMenuItem2.Name = "toolStripMenuItem2";
-            toolStripMenuItem2.Size = new Size(158, 6);
+            toolStripMenuItem2.Size = new Size(177, 6);
             // 
             // 終了ToolStripMenuItem
             // 
             終了ToolStripMenuItem.Name = "終了ToolStripMenuItem";
-            終了ToolStripMenuItem.Size = new Size(161, 22);
+            終了ToolStripMenuItem.Size = new Size(180, 22);
             終了ToolStripMenuItem.Text = "終了";
             終了ToolStripMenuItem.Click += 終了ToolStripMenuItem_Click;
             // 
@@ -186,6 +189,7 @@
             undoButton.Size = new Size(38, 23);
             undoButton.TabIndex = 8;
             undoButton.Text = "<";
+            toolTip1.SetToolTip(undoButton, "元に戻す");
             undoButton.UseVisualStyleBackColor = true;
             undoButton.Click += undoButton_Click;
             // 
@@ -200,6 +204,7 @@
             redoButton.Size = new Size(37, 23);
             redoButton.TabIndex = 9;
             redoButton.Text = ">";
+            toolTip2.SetToolTip(redoButton, "やり直し");
             redoButton.UseVisualStyleBackColor = true;
             redoButton.Click += redoButton_Click;
             // 
@@ -252,5 +257,7 @@
         private ToolStripMenuItem 背景色ToolStripMenuItem;
         private ColorDialog colorDialog1;
         private ToolStripStatusLabel textLength;
+        private ToolTip toolTip1;
+        private ToolTip toolTip2;
     }
 }
